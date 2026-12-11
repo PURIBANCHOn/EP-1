@@ -12,13 +12,45 @@
     <main>
       <h1>ระบบยืม-คืนอุปกรณ์</h1>
 
-      <!-- CP4: เปลี่ยน ... เป็นชื่อของตัวเอง (ไม่ต้องใส่รหัสนักศึกษา) -->
-      <p id="developer">ผู้พัฒนา: ...</p>
+      <p id="developer">ผู้พัฒนา: PURIBANCHON KHEMNGOEN</p>
 
       <p id="summary">กำลังโหลดข้อมูล</p>
 
-      <!-- CP5: รายการอุปกรณ์จะแสดงในกล่องนี้ -->
+      <input id="search" placeholder="ค้นหาอุปกรณ์ตามชื่อ" />
+      <button id="reset" type="button">รีเซ็ตข้อมูล</button>
+
+      <!-- รายการอุปกรณ์จะแสดงในกล่องนี้ -->
       <ul id="equipment-list"></ul>
+
+      <h2>กติกาการยืม</h2>
+      <ol>
+        <li>ยืมได้ครั้งละ 3 วัน</li>
+        <li>คืนตรงเวลา</li>
+        <li>ระบุหมายเหตุเมื่อยืมอุปกรณ์</li>
+        <li>ดูแลอุปกรณ์ให้อยู่ในสภาพดี</li>
+      </ol>
+
+      <h2>เพิ่มอุปกรณ์ใหม่</h2>
+      <form id="add-form">
+        <input id="new-code" placeholder="รหัส เช่น NB-002" required />
+        <input id="new-name" placeholder="ชื่ออุปกรณ์" required />
+        <button type="submit">เพิ่ม</button>
+      </form>
+
+      <h2>ประวัติการยืม-คืน</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>เวลา</th>
+            <th>อุปกรณ์</th>
+            <th>สถานะ</th>
+            <th>ผู้ยืม</th>
+            <th>เวลาที่ต้องคืน</th>
+            <th>หมายเหตุ</th>
+          </tr>
+        </thead>
+        <tbody id="log-list"></tbody>
+      </table>
     </main>
     <script type="module" src="/main.js"></script>
   </body>

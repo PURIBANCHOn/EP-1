@@ -1,6 +1,7 @@
 [
-  { "id": 1, "name": "กล้อง", "available": true },
-  { "id": 2, "name": "โปรเจกเตอร์", "available": false },
-  { "id": 3, "name": "ไมโครโฟน", "available": true },
-  { "id": 4, "name": "ขาตั้งกล้อง", "available": false }
+  { "id": 1, "code": "NB-001", "name": "Notebook Dell", "borrower": "" },
+  { "id": 2, "code": "PJ-001", "name": "โปรเจคเตอร์ Epson", "borrower": "" },
+  { "id": 3, "code": "MS-001", "name": "เมาส์ไร้สาย", "borrower": "" },
+  { "id": 4, "code": "HD-001", "name": "สาย HDMI", "borrower": "" },
+  { "id": 5, "code": "WC-001", "name": "Webcam Logitech", "borrower": "" }
 ]
