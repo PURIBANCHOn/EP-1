@@ -32,6 +32,10 @@ th {
   background: #eee;
 }
 
+h2 {
+  color: #c2410c;
+}
+
 input {
   padding: 4px;
   margin-right: 4px;
